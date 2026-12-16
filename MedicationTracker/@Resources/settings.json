@@ -1,0 +1,8 @@
+{
+  "maxMedications": 8,
+  "medications": [
+
+  ],
+  "timeFormat": "12h",
+  "weekStartsOn": "Monday"
+}
